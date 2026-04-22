@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Dribbble</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff;
+            color: #111;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 24px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .logo-search {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .logo-search h2 {
+            margin: 0;
+            color: #ea4c89;
+            font-size: 20px;
+        }
+
+        .logo-search input {
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            border-radius: 20px;
+            font-size: 14px;
+            width: 200px;
+        }
+
+        header nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            gap: 16px;
+        }
+
+        header nav a {
+            text-decoration: none;
+            color: #444;
+            font-size: 14px;
+        }
+
+        .header-buttons {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .header-buttons a {
+            text-decoration: none;
+            color: #444;
+            font-size: 14px;
+        }
+
+        .btn-pink {
+            padding: 8px 16px;
+            background: #ea4c89;
+            color: #fff;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .cards-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            padding: 24px;
+        }
+
+        .card {
+            width: calc(25% - 12px);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 8px;
+            display: block;
+        }
+
+        .card-info {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 8px;
+        }
+
+        .card-author {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 13px;
+            color: #444;
+        }
+
+        .card-author img {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+        }
+
+        .card-likes {
+            font-size: 13px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+    <header class="slot-borda">
+        <div class="logo-search slot-borda">
+            <h2>dribbble</h2>
+            <input type="text" placeholder="O que você está procurando?">
+        </div>
+        <nav class="slot-borda">
+            <ul>
+                <li><a href="#">Discover</a></li>
+                <li><a href="#">Animation</a></li>
+                <li><a href="#">Branding</a></li>
+                <li><a href="#">Illustration</a></li>
+                <li><a href="#">Mobile</a></li>
+                <li><a href="#">Print</a></li>
+                <li><a href="#">Web Design</a></li>
+            </ul>
+        </nav>
+        <div class="header-buttons slot-borda">
+            <a href="#">Sign in</a>
+            <a href="#" class="btn-pink">Sign up</a>
+        </div>
+    </header>
+
+    <main class="slot-borda">
+        <div class="cards-grid slot-borda">
+            <div class="card slot-borda">
+                <img src="https://picsum.photos/260/200?random=1" alt="Card 1">
+                <div class="card-info">
+                    <div class="card-author">
+                        <img src="https://picsum.photos/24/24?random=11" alt="Avatar">
+                        <span>Designer 1</span>
+                    </div>
+                    <span class="card-likes">&#9825; 120</span>
+                </div>
+            </div>
+            <div class="card slot-borda">
+                <img src="https://picsum.photos/260/200?random=2" alt="Card 2">
+                <div class="card-info">
+                    <div class="card-author">
+                        <img src="https://picsum.photos/24/24?random=12" alt="Avatar">
+                        <span>Designer 2</span>
+                    </div>
+                    <span class="card-likes">&#9825; 98</span>
+                </div>
+            </div>
+            <div class="card slot-borda">
+                <img src="https://picsum.photos/260/200?random=3" alt="Card 3">
+                <div class="card-info">
+                    <div class="card-author">
+                        <img src="https://picsum.photos/24/24?random=13" alt="Avatar">
+                        <span>Designer 3</span>
+                    </div>
+                    <span class="card-likes">&#9825; 74</span>
+                </div>
+            </div>
+            <div class="card slot-borda">
+                <img src="https://picsum.photos/260/200?random=4" alt="Card 4">
+                <div class="card-info">
+                    <div class="card-author">
+                        <img src="https://picsum.photos/24/24?random=14" alt="Avatar">
+                        <span>Designer 4</span>
+                    </div>
+                    <span class="card-likes">&#9825; 210</span>
+                </div>
+            </div>
+            <div class="card slot-borda">
+                <img src="https://picsum.photos/260/200?random=5" alt="Card 5">
+                <div class="card-info">
+                    <div class="card-author">
+                        <img src="https://picsum.photos/24/24?random=15" alt="Avatar">
+                        <span>Designer 5</span>
+                    </div>
+                    <span class="card-likes">&#9825; 55</span>
+                </div>
+            </div>
+            <div class="card slot-borda">
+                <img src="https://picsum.photos/260/200?random=6" alt="Card 6">
+                <div class="card-info">
+                    <div class="card-author">
+                        <img src="https://picsum.photos/24/24?random=16" alt="Avatar">
+                        <span>Designer 6</span>
+                    </div>
+                    <span class="card-likes">&#9825; 183</span>
+                </div>
+            </div>
+            <div class="card slot-borda">
+                <img src="https://picsum.photos/260/200?random=7" alt="Card 7">
+                <div class="card-info">
+                    <div class="card-author">
+                        <img src="https://picsum.photos/24/24?random=17" alt="Avatar">
+                        <span>Designer 7</span>
+                    </div>
+                    <span class="card-likes">&#9825; 67</span>
+                </div>
+            </div>
+            <div class="card slot-borda">
+                <img src="https://picsum.photos/260/200?random=8" alt="Card 8">
+                <div class="card-info">
+                    <div class="card-author">
+                        <img src="https://picsum.photos/24/24?random=18" alt="Avatar">
+                        <span>Designer 8</span>
+                    </div>
+                    <span class="card-likes">&#9825; 302</span>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout GitHub</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0d1117;
+            color: #fff;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 24px;
+            border-bottom: 1px solid #30363d;
+        }
+
+        .logo-nav {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logo-nav img {
+            width: 32px;
+        }
+
+        nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            gap: 16px;
+        }
+
+        nav ul a {
+            text-decoration: none;
+            color: #fff;
+            font-size: 14px;
+        }
+
+        .header-buttons {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .header-buttons a {
+            text-decoration: none;
+            color: #fff;
+            font-size: 14px;
+        }
+
+        .btn-outline-white {
+            padding: 6px 14px;
+            border: 1px solid #555;
+            border-radius: 6px;
+            color: #fff;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 24px 60px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 16px;
+            color: #aaa;
+            line-height: 1.6;
+            margin-bottom: 32px;
+        }
+
+        .hero-form {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .hero-form input {
+            padding: 10px 16px;
+            border-radius: 6px;
+            border: 1px solid #30363d;
+            background: #161b22;
+            color: #fff;
+            font-size: 14px;
+            width: 240px;
+        }
+
+        .btn-green {
+            padding: 10px 20px;
+            background: #2da44e;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 14px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .btn-secondary {
+            padding: 10px 20px;
+            border: 1px solid #555;
+            border-radius: 6px;
+            color: #fff;
+            text-decoration: none;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <header class="slot-borda">
+        <div class="logo-nav slot-borda">
+            <img src="https://picsum.photos/32/32" alt="Logo GitHub">
+            <nav class="slot-borda">
+                <ul>
+                    <li><a href="#">Plataforma</a></li>
+                    <li><a href="#">Soluções </a></li>
+                    <li><a href="#">Recursos </a></li>
+                    <li><a href="#">Código aberto </a></li>
+                    <li><a href="#">Enterprise</a></li>
+                    <li><a href="#">Preços</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="header-buttons slot-borda">
+            <a href="#">Entrar</a>
+            <a href="#" class="btn-outline-white">Criar uma conta</a>
+        </div>
+    </header>
+
+    <main class="slot-borda">
+        <section class="hero slot-borda">
+            <h1>O futuro do desenvolvimento de software acontece em conjunto</h1>
+            <p>As ferramentas e as tendências evoluem, mas a colaboração permanece. Com o GitHub, desenvolvedores, agentes e código se unem em uma única plataforma.</p>
+            <div class="hero-form slot-borda">
+                <input type="email" placeholder="Digite seu e-mail">
+                <a href="#" class="btn-green">Cadastrar-se no GitHub</a>
+                <a href="#" class="btn-secondary">Experimente o GitHub Copilot Free</a>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

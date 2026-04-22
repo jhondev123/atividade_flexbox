@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Netflix</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #141414;
+            color: #fff;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 40px;
+        }
+
+        header h2 {
+            color: #e50914;
+            margin: 0;
+        }
+
+        header nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            gap: 16px;
+        }
+
+        header nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .btn-red {
+            padding: 8px 16px;
+            background: #e50914;
+            color: #fff;
+            border-radius: 4px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        main {
+            padding: 20px 40px;
+        }
+
+        .section-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .cards-row {
+            display: flex;
+            gap: 8px;
+            overflow-x: auto;
+            padding-bottom: 8px;
+        }
+
+        .card-movie {
+            position: relative;
+            flex-shrink: 0;
+            width: 160px;
+        }
+
+        .card-movie img {
+            width: 100%;
+            border-radius: 4px;
+            display: block;
+        }
+
+        .card-movie .numero {
+            position: absolute;
+            bottom: -8px;
+            left: -10px;
+            font-size: 64px;
+            font-weight: bold;
+            color: #222;
+            -webkit-text-stroke: 2px #555;
+            line-height: 1;
+        }
+
+        .features {
+            display: flex;
+            gap: 16px;
+            margin-top: 48px;
+        }
+
+        .feature-card {
+            flex: 1;
+            padding: 20px;
+            border: 1px solid #333;
+            border-radius: 4px;
+        }
+
+        .feature-card h3 {
+            margin: 0 0 8px 0;
+            font-size: 20px;
+        }
+
+        .feature-card p {
+            margin: 0 0 12px 0;
+            font-size: 14px;
+            color: #ccc;
+        }
+
+        .feature-card img {
+            width: 48px;
+            float: right;
+        }
+    </style>
+</head>
+<body>
+    <header class="slot-borda">
+        <h2>NETFLIX</h2>
+        <nav class="slot-borda">
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Séries</a></li>
+                <li><a href="#">Filmes</a></li>
+                <li><a href="#">Novidades</a></li>
+            </ul>
+        </nav>
+        <a href="#" class="btn-red">Assinar</a>
+    </header>
+
+    <main class="slot-borda">
+        <section class="slot-borda">
+            <p class="section-title">Em alta</p>
+            <div class="cards-row slot-borda">
+                <div class="card-movie slot-borda">
+                    <span class="numero">1</span>
+                    <img src="https://picsum.photos/160/220?random=1" alt="Série 1">
+                </div>
+                <div class="card-movie slot-borda">
+                    <span class="numero">2</span>
+                    <img src="https://picsum.photos/160/220?random=2" alt="Série 2">
+                </div>
+                <div class="card-movie slot-borda">
+                    <span class="numero">3</span>
+                    <img src="https://picsum.photos/160/220?random=3" alt="Série 3">
+                </div>
+                <div class="card-movie slot-borda">
+                    <span class="numero">4</span>
+                    <img src="https://picsum.photos/160/220?random=4" alt="Série 4">
+                </div>
+                <div class="card-movie slot-borda">
+                    <span class="numero">5</span>
+                    <img src="https://picsum.photos/160/220?random=5" alt="Série 5">
+                </div>
+                <div class="card-movie slot-borda">
+                    <span class="numero">6</span>
+                    <img src="https://picsum.photos/160/220?random=6" alt="Série 6">
+                </div>
+            </div>
+        </section>
+
+        <section class="slot-borda">
+            <p class="section-title">Mais motivos para assinar</p>
+            <div class="features slot-borda">
+                <div class="feature-card slot-borda">
+                    <h3>Aproveite na TV</h3>
+                    <p>Assista em Smart TVs, PlayStation, Xbox, Chromecast, Apple TV, aparelhos de Blu-ray e outros dispositivos.</p>
+                    <img src="https://picsum.photos/48/48?random=7" alt="TV">
+                </div>
+                <div class="feature-card slot-borda">
+                    <h3>Baixe séries para assistir offline</h3>
+                    <p>Salve seus títulos favoritos e sempre terá algo para assistir.</p>
+                    <img src="https://picsum.photos/48/48?random=8" alt="Download">
+                </div>
+                <div class="feature-card slot-borda">
+                    <h3>Assista onde quiser</h3>
+                    <p>Assista a quantos filmes e séries você quiser no celular, tablet, laptop e TV.</p>
+                    <img src="https://picsum.photos/48/48?random=9" alt="Dispositivos">
+                </div>
+                <div class="feature-card slot-borda">
+                    <h3>Crie perfis para crianças</h3>
+                    <p>Deixe as crianças se aventurarem com seus personagens favoritos em um espaço feito só para elas.</p>
+                    <img src="https://picsum.photos/48/48?random=10" alt="Crianças">
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

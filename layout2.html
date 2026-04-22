@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Figma</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff;
+            color: #111;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 24px;
+            border-bottom: 1px solid #e5e5e5;
+        }
+
+        .logo-nav {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+
+        .logo-nav img {
+            width: 32px;
+        }
+
+        nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul a {
+            text-decoration: none;
+            color: #111;
+        }
+
+        .header-buttons {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .header-buttons a {
+            text-decoration: none;
+            color: #111;
+        }
+
+        .btn-outline {
+            padding: 8px 16px;
+            border: 1px solid #111;
+            border-radius: 6px;
+            color: #111;
+            text-decoration: none;
+        }
+
+        .btn-dark {
+            padding: 8px 16px;
+            background: #111;
+            color: #fff;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            padding: 40px 24px;
+        }
+
+        .hero-text {
+            width: 60%;
+            padding-right: 24px;
+        }
+
+        .hero-text h1 {
+            font-size: 48px;
+            margin: 0 0 16px 0;
+        }
+
+        .hero-text p {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 24px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 12px;
+        }
+
+        .hero-img {
+            width: 40%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-img img {
+            width: 100%;
+            max-width: 380px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header class="slot-borda">
+        <div class="logo-nav slot-borda">
+            <img src="https://picsum.photos/32/32" alt="Logo Figma">
+            <nav class="slot-borda">
+                <ul>
+                    <li><a href="#">Produtos</a></li>
+                    <li><a href="#">Soluções</a></li>
+                    <li><a href="#">Comunidade </a></li>
+                    <li><a href="#">Recursos</a></li>
+                    <li><a href="#">Preços</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="header-buttons slot-borda">
+            <a href="#">Entrar</a>
+            <a href="#" class="btn-outline">Fale com a equipe de vendas</a>
+            <a href="#" class="btn-dark">Comece sem custos</a>
+        </div>
+    </header>
+
+    <main class="slot-borda">
+        <section class="hero slot-borda">
+            <div class="hero-text slot-borda">
+                <h1>Figma Design</h1>
+                <p>O Figma é uma ferramenta de design poderosa e colaborativa para equipes. Explore ideias e obtenha feedback, crie protótipos realistas e otimize o desenvolvimento de produtos com design systems. O Figma Design está incluído no acesso Full em todos os planos.</p>
+                <div class="hero-buttons slot-borda">
+                    <a href="#" class="btn-dark">Comece agora</a>
+                    <a href="#" class="btn-outline">Fale com a equipe de vendas</a>
+                </div>
+            </div>
+            <div class="hero-img slot-borda">
+                <img src="https://picsum.photos/380/420" alt="Ilustração Figma">
+            </div>
+        </section>
+    </main>
+</body>
+</html>
